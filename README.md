@@ -1,6 +1,6 @@
 # Cyber Town
 
-## 项目简介
+## 项目简介 🌆
 
 Cyber Town 是一个基于 **Godot + FastAPI + LLM** 构建的 2D AI NPC 互动原型。
 
@@ -8,7 +8,7 @@ Cyber Town 是一个基于 **Godot + FastAPI + LLM** 构建的 2D AI NPC 互动�
 
 它不是一个已经完成商业化内容生产的游戏，而是一个面向作品集、原型验证和 AI 游戏交互探索的可运行项目。
 
-## 核心功能
+## 核心功能 ✨
 
 ### 1. 玩家移动与场景交互
 - 使用 `WASD` 在小镇中移动
@@ -83,7 +83,7 @@ Cyber Town 是一个基于 **Godot + FastAPI + LLM** 构建的 2D AI NPC 互动�
   - `Seaside Town`
   - `Magic Campus`
 
-## 技术栈
+## 技术栈 🛠️
 
 ### 前端
 - **Godot 4.x**
@@ -106,7 +106,7 @@ Cyber Town 是一个基于 **Godot + FastAPI + LLM** 构建的 2D AI NPC 互动�
 - 世界配置：JSON 配置驱动
 - 关系 / 任务：规则法状态更新
 
-## 项目结构
+## 项目结构 📁
 
 ```text
 Helloagents-AI-Town/
@@ -146,7 +146,7 @@ Helloagents-AI-Town/
         └── ui/
 ```
 
-## 运行方式
+## 运行方式 🚀
 
 ### 1. 后端启动
 
@@ -208,7 +208,7 @@ LLM_TIMEOUT=20
 - 游戏内靠近 NPC 并按 `E`
 - 在对话框中输入内容，即可触发真实后端对话链路
 
-## 交互玩法说明
+## 交互玩法说明 🎮
 
 ### 基础交互
 - `WASD`：玩家移动
@@ -228,7 +228,7 @@ LLM_TIMEOUT=20
 - 切换不同 world preset
 - 当前配置保存后可再次加载
 
-## 当前进展
+## 当前进展 📌
 
 ### 已完成
 - Godot + FastAPI + LLM 的前后端真实闭环
@@ -253,7 +253,7 @@ LLM_TIMEOUT=20
 - 更完整的游戏化交互与状态反馈
 - 更细粒度的任务与情绪系统
 
-## 下一步规划
+## 下一步规划 🔭
 
 - 将当前占位美术逐步替换为统一风格的正式素材
 - 继续完善 World Editor，使“玩家定义世界”更易用
@@ -261,7 +261,7 @@ LLM_TIMEOUT=20
 - 接入 AI 生成场景 / 头像 / 建筑素材工作流
 - 增加更完整的探索、收集、任务推进与状态变化
 
-## 项目亮点 / 简历可写点
+## 项目亮点💡
 
 - 搭建了 **Godot + FastAPI + LLM** 的前后端联动 AI 互动原型
 - 设计并实现了 NPC 的**角色设定、短期记忆、长期记忆、关系状态、任务系统**
@@ -269,39 +269,23 @@ LLM_TIMEOUT=20
 - 探索了 **AI 对话能力 + 游戏交互 + 世界配置编辑** 的原型结合方式
 - 将 AI NPC 不仅做成“能回答问题”，而是推进到“有状态、有记忆、有关系变化”的可互动系统
 
-## 效果展示
+## 效果展示 🖼️
 
-### 游戏画面
+### 小镇主场景
 
-建议将截图统一放到：
-
-```text
-docs/images/
-```
-
-例如：
-
-```text
-docs/images/scene-overview.png
-docs/images/dialogue-ui.png
-docs/images/world-editor.png
-```
-
-然后在 README 中直接使用标准 Markdown 引用：
-
-```md
 ![小镇主场景](docs/images/scene-overview.png)
 ![对话界面](docs/images/dialogue-ui.png)
-![世界编辑面板](docs/images/world-editor.png)
-```
 
-### 建议展示内容
+
+
+### 建议补充的展示内容
+
 - 小镇主场景截图
 - NPC 对话界面截图
 - 关系 / 任务 / 记忆展示截图
 - World Editor 面板截图
 
-## 说明
+## 说明 📎
 
 - 当前项目更偏向 **AI 游戏交互原型**，重点在于系统闭环与扩展能力，而不是完整商业化内容量
 - 部分 UI、美术与编辑器体验仍在持续优化中
